@@ -1,0 +1,20 @@
+{
+  "name": "os-simulator-server",
+  "version": "1.0.0",
+  "description": "操作系统模拟器 - 后端内核",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch index.js",
+    "start": "node index.js"
+  },
+  "keywords": ["os", "simulator", "filesystem", "ipc"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2",
+    "cors": "^2.8.5"
+  }
+}
+
